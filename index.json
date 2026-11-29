@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T03:22:01.511Z",
+  "updatedAt": "2026-11-29T04:00:53.328Z",
   "islands": [
     {
       "owner": "bmetallica",
       "name": "Insel von bmetallica",
       "epoch": "gh-bmetallica--transcendence_age",
       "population": 2580,
-      "exportedAt": "2026-11-29T03:20:24.281Z",
+      "exportedAt": "2026-11-29T04:00:35.191Z",
       "hasOffers": true,
       "hasPacks": true
     }
